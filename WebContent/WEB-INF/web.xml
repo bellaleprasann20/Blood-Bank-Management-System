@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app id="WebApp_ID" version="2.4" xmlns="http://java.sun.com/xml/ns/j2ee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+	<display-name>PInfoSystem</display-name>
+	<welcome-file-list>
+		<welcome-file>index.html</welcome-file>
+		<welcome-file>index.htm</welcome-file>
+		<welcome-file>index.jsp</welcome-file>
+		<welcome-file>default.html</welcome-file>
+		<welcome-file>default.htm</welcome-file>
+		<welcome-file>default.jsp</welcome-file>
+	</welcome-file-list>
+	
+	 <servlet>
+             <servlet-name>reg</servlet-name>
+             <servlet-class>RegisterServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>reg</servlet-name>
+                <url-pattern>/reg</url-pattern>       
+  </servlet-mapping>
+  
+  <servlet>
+             <servlet-name>d</servlet-name>
+             <servlet-class>DoctorServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>d</servlet-name>
+                <url-pattern>/d</url-pattern>       
+  </servlet-mapping>
+  
+  
+  
+   <servlet>
+             <servlet-name>dg</servlet-name>
+             <servlet-class>DrugsServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>dg</servlet-name>
+                <url-pattern>/dg</url-pattern>       
+  </servlet-mapping>
+  
+  
+  
+  
+   <servlet>
+             <servlet-name>rq</servlet-name>
+             <servlet-class>RequestServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>rq</servlet-name>
+                <url-pattern>/rq</url-pattern>       
+  </servlet-mapping>
+  
+  
+  
+    
+   <servlet>
+             <servlet-name>sl</servlet-name>
+             <servlet-class>SolutionServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>sl</servlet-name>
+                <url-pattern>/sl</url-pattern>       
+  </servlet-mapping>
+  
+  
+  <servlet>
+             <servlet-name>lg</servlet-name>
+             <servlet-class>LoginServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>lg</servlet-name>
+                <url-pattern>/lg</url-pattern>       
+  </servlet-mapping>
+  
+  
+  <servlet>
+             <servlet-name>pt</servlet-name>
+             <servlet-class>PatientServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>pt</servlet-name>
+                <url-pattern>/pt</url-pattern>       
+  </servlet-mapping>
+  
+  <servlet>
+             <servlet-name>AdminLoginServ</servlet-name>
+             <servlet-class>AdminLoginServlet</servlet-class>
+  </servlet>
+  
+   <servlet-mapping>
+                <servlet-name>AdminLoginServ</servlet-name>
+                <url-pattern>/AdminLoginServ</url-pattern>       
+  </servlet-mapping>
+ 
+</web-app>

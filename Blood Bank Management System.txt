@@ -1,0 +1,75 @@
+create database PatientInfo;
+
+use PatientInfo;
+
+
+create table register
+(
+userName varchar(30),
+Password varchar(30),
+ConfirmPass varchar(30),
+EmailID varchar(30),
+primary key(UserName));
+
+
+
+create table DoctorInfo
+(
+DoctorName varchar(30),
+Specilist varchar(30),
+Qualification varchar(30),
+Experience varchar(30),
+Achievements varchar(30),
+Cnumber varchar(30),
+EmailID varchar(30),
+primary key(Cnumber));
+
+
+create table Drugdetails
+(
+Snumber varchar(30),
+PatientName varchar(30),
+DoctorName varchar(30),
+Prescription varchar(30),
+Date1 varchar(30),
+Description varchar(30),
+primary key(Snumber));
+
+
+
+create table Request
+(
+requestID varchar(30),
+PatientID varchar(30),
+Subject varchar(30),
+Details varchar(30),
+Date1 varchar(30),
+primary key(requestID));
+
+create table Solution
+(
+solutionID varchar(30),
+RequestID varchar(30),
+Details varchar(30),
+Date1 varchar(30),
+DoctorName varchar(30),
+primary key(solutionID));
+
+
+
+create table PatientInfo
+(
+PatientID varchar(30),
+FName varchar(30),
+LName varchar(30),
+Cnumber varchar(30),
+Address varchar(30),
+Deseases varchar(30),
+Problem varchar(30),
+Duration varchar(30),
+date1 varchar(30),
+DoctorName varchar(30),
+primary key(PatientID));
+
+
+
